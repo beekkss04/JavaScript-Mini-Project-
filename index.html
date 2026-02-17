@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<script src="script.js"></script>
+ <link rel="stylesheet" href="style.css">
+<body>
+   <div class="card">
+
+    <h2>Currency Converter</h2>
+
+    <!-- Amount input -->
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <!-- FROM SECTION -->
+    <div class="currency-section">
+        <p>From</p>
+        <div class="btn-group">
+            <button class="from-btn active" onclick="selectFrom('INR', this)">INR</button>
+            <button class="from-btn" onclick="selectFrom('USD', this)">USD</button>
+            <button class="from-btn" onclick="selectFrom('EUR', this)">EUR</button>
+        </div>
+    </div>
+
+    <!-- TO SECTION -->
+    <div class="currency-section">
+        <p>To</p>
+        <div class="btn-group">
+            <button class="to-btn" onclick="selectTo('INR', this)">INR</button>
+            <button class="to-btn active" onclick="selectTo('USD', this)">USD</button>
+            <button class="to-btn" onclick="selectTo('EUR', this)">EUR</button>
+        </div>
+    </div>
+
+    <!-- Convert button -->
+    <button class="convert-btn" onclick="convertMoney()">Convert</button>
+
+    <!-- Result -->
+    <div id="resultBox">
+        <p id="result">Result will appear here</p>
+    </div>
+
+</div> 
+</body>
+</html>

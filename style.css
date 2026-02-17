@@ -1,0 +1,85 @@
+/* Page background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;   /* dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main box */
+.card {
+    width: 360px;
+    background-color: #1c1c1c;  /* dark grey */
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Input field */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    background-color: #222;
+    color: white;
+    font-size: 16px;
+}
+
+/* Section spacing */
+.currency-section {
+    margin-bottom: 15px;
+}
+
+/* Button group */
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Normal buttons */
+.btn-group button {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+/* Active button (selected currency) */
+.btn-group button.active {
+    background-color: #007bff;  /* strong blue */
+}
+
+/* Convert button */
+.convert-btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Result box */
+#resultBox {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #222;
+    border-radius: 5px;
+}
